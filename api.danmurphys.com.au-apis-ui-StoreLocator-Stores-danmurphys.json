@@ -8239,7 +8239,6 @@
       "Facilities": [
         "Online- Collect From Store",
         "SYS- Return Store",
-        "SYS- Chilled",
         "SYS- Store",
         "SYS- NBD",
         "SYS- PAD",
@@ -8263,42 +8262,42 @@
       "OpeningHours": [
         {
           "Day": "Wednesday",
-          "Hours": "9:00 AM - 10:00 PM",
+          "Hours": "9:00AM - 10:00PM",
           "Date": "2026-12-16T00:00:00.0000000"
         },
         {
           "Day": "Thursday",
-          "Hours": "9:00 AM - 10:00 PM",
+          "Hours": "9:00AM - 10:00PM",
           "Date": "2026-12-17T00:00:00.0000000"
         },
         {
           "Day": "Friday",
-          "Hours": "9:00 AM - 10:00 PM",
+          "Hours": "9:00AM - 10:00PM",
           "Date": "2026-12-18T00:00:00.0000000"
         },
         {
           "Day": "Saturday",
-          "Hours": "9:00 AM - 9:00 PM",
+          "Hours": "9:00AM - 9:00PM",
           "Date": "2026-12-19T00:00:00.0000000"
         },
         {
           "Day": "Sunday",
-          "Hours": "9:00 AM - 8:00 PM",
+          "Hours": "9:00AM - 8:00PM",
           "Date": "2026-12-20T00:00:00.0000000"
         },
         {
           "Day": "Monday",
-          "Hours": "9:00 AM - 9:00 PM",
+          "Hours": "9:00AM - 9:00PM",
           "Date": "2026-12-21T00:00:00.0000000"
         },
         {
           "Day": "Tuesday",
-          "Hours": "9:00 AM - 10:00 PM",
+          "Hours": "9:00AM - 10:00PM",
           "Date": "2026-12-22T00:00:00.0000000"
         },
         {
           "Day": "Wednesday",
-          "Hours": "9:00 AM - 10:00 PM",
+          "Hours": "9:00AM - 10:00PM",
           "Date": "2026-12-23T00:00:00.0000000"
         }
       ],
@@ -10332,11 +10331,10 @@
       "GmtZone": "10:0",
       "Country": "Australia",
       "Extra5": ",,2400/100420",
-      "IsClickAndCollectEnabled": true,
+      "IsClickAndCollectEnabled": false,
       "IsDeliveryEnabled": false,
-      "IsBackorderEnabled": true,
+      "IsBackorderEnabled": false,
       "Facilities": [
-        "Online- Collect From Store",
         "SYS- Return Store",
         "SYS- Chilled",
         "SYS- Store",
@@ -10362,42 +10360,42 @@
       "OpeningHours": [
         {
           "Day": "Wednesday",
-          "Hours": "9:00 AM - 10:00 PM",
+          "Hours": "9:00AM - 10:00PM",
           "Date": "2026-12-16T00:00:00.0000000"
         },
         {
           "Day": "Thursday",
-          "Hours": "9:00 AM - 10:00 PM",
+          "Hours": "9:00AM - 10:00PM",
           "Date": "2026-12-17T00:00:00.0000000"
         },
         {
           "Day": "Friday",
-          "Hours": "9:00 AM - 11:00 PM",
+          "Hours": "9:00AM - 11:00PM",
           "Date": "2026-12-18T00:00:00.0000000"
         },
         {
           "Day": "Saturday",
-          "Hours": "9:00 AM - 11:00 PM",
+          "Hours": "9:00AM - 11:00PM",
           "Date": "2026-12-19T00:00:00.0000000"
         },
         {
           "Day": "Sunday",
-          "Hours": "9:00 AM - 10:00 PM",
+          "Hours": "9:00AM - 10:00PM",
           "Date": "2026-12-20T00:00:00.0000000"
         },
         {
           "Day": "Monday",
-          "Hours": "9:00 AM - 10:00 PM",
+          "Hours": "9:00AM - 10:00PM",
           "Date": "2026-12-21T00:00:00.0000000"
         },
         {
           "Day": "Tuesday",
-          "Hours": "9:00 AM - 10:00 PM",
+          "Hours": "9:00AM - 10:00PM",
           "Date": "2026-12-22T00:00:00.0000000"
         },
         {
           "Day": "Wednesday",
-          "Hours": "9:00 AM - 10:00 PM",
+          "Hours": "9:00AM - 10:00PM",
           "Date": "2026-12-23T00:00:00.0000000"
         }
       ],
