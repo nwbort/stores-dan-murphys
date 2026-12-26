@@ -38,11 +38,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "11:00 AM - 6:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -76,6 +71,11 @@
           "Day": "Friday",
           "Hours": "11:00 AM - 5:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "11:00 AM - 7:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -121,11 +121,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -159,6 +154,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -205,11 +205,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -243,6 +238,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 8:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -290,11 +290,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -328,6 +323,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -374,11 +374,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -412,6 +407,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -457,11 +457,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -495,6 +490,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -540,11 +540,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -578,6 +573,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -624,11 +624,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -662,6 +657,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -708,11 +708,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -746,6 +741,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -787,11 +787,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "11:00 AM - 5:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -825,6 +820,11 @@
           "Day": "Friday",
           "Hours": "11:00 AM - 5:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "11:00 AM - 7:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -871,11 +871,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -909,6 +904,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -954,11 +954,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -992,6 +987,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 8:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -1038,11 +1038,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -1076,6 +1071,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -1123,11 +1123,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -1161,6 +1156,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -1206,11 +1206,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -1244,6 +1239,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -1291,11 +1291,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -1329,6 +1324,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -1373,11 +1373,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -1411,6 +1406,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -1454,11 +1454,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -1492,6 +1487,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -1537,11 +1537,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00AM - 8:00PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -1575,6 +1570,11 @@
           "Day": "Friday",
           "Hours": "10:00AM - 7:00PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00AM - 9:00PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -1618,11 +1618,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -1656,6 +1651,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -1703,11 +1703,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -1741,6 +1736,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -1786,11 +1786,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -1824,6 +1819,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -1871,11 +1871,6 @@
       "Phone": "1300 72 33 88",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -1909,6 +1904,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -1955,11 +1955,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -1993,6 +1988,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -2041,11 +2041,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -2079,6 +2074,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -2125,11 +2125,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -2163,6 +2158,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -2209,11 +2209,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -2247,6 +2242,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -2290,11 +2290,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -2328,6 +2323,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -2374,11 +2374,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -2412,6 +2407,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -2458,11 +2458,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -2496,6 +2491,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -2542,11 +2542,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -2580,6 +2575,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -2627,11 +2627,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -2665,6 +2660,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -2708,11 +2708,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "10:00 AM - 6:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -2746,6 +2741,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 6:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "10:00 AM - 8:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -2793,11 +2793,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -2831,6 +2826,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -2877,11 +2877,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -2915,6 +2910,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -2962,11 +2962,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -3000,6 +2995,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -3047,11 +3047,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00AM - 8:00PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -3085,6 +3080,11 @@
           "Day": "Friday",
           "Hours": "10:00AM - 7:00PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00AM - 10:00PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -3133,11 +3133,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -3171,6 +3166,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -3219,11 +3219,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -3257,6 +3252,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -3304,11 +3304,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -3342,6 +3337,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -3389,11 +3389,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -3427,6 +3422,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -3473,11 +3473,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -3511,6 +3506,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -3557,11 +3557,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -3595,6 +3590,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -3643,11 +3643,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -3681,6 +3676,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -3729,11 +3729,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -3767,6 +3762,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -3812,11 +3812,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -3850,6 +3845,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -3897,11 +3897,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -3935,6 +3930,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -3982,11 +3982,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -4020,6 +4015,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -4066,11 +4066,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -4104,6 +4099,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -4151,11 +4151,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -4189,6 +4184,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -4234,11 +4234,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -4272,6 +4267,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -4318,11 +4318,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "10:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -4356,6 +4351,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "10:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -4399,11 +4399,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -4437,6 +4432,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -4483,11 +4483,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -4521,6 +4516,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 8:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -4568,11 +4568,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -4606,6 +4601,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -4651,11 +4651,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -4689,6 +4684,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -4736,11 +4736,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -4774,6 +4769,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -4818,11 +4818,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -4856,6 +4851,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -4902,11 +4902,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -4940,6 +4935,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -4986,11 +4986,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -5024,6 +5019,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -5070,11 +5070,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -5108,6 +5103,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -5153,11 +5153,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -5191,6 +5186,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 8:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -5237,11 +5237,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -5275,6 +5270,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -5321,11 +5321,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -5359,6 +5354,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -5405,11 +5405,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -5443,6 +5438,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -5489,11 +5489,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -5527,6 +5522,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -5574,11 +5574,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -5612,6 +5607,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -5656,11 +5656,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "8:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -5694,6 +5689,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "8:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -5740,11 +5740,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -5778,6 +5773,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "8:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -5824,11 +5824,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -5862,6 +5857,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -5908,11 +5908,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -5946,6 +5941,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -5992,11 +5992,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -6030,6 +6025,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -6076,11 +6076,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -6114,6 +6109,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -6160,11 +6160,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -6198,6 +6193,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -6244,11 +6244,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -6282,6 +6277,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -6327,11 +6327,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "8:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -6365,6 +6360,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "8:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -6411,11 +6411,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -6449,6 +6444,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -6495,11 +6495,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -6533,6 +6528,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -6578,11 +6578,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -6616,6 +6611,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -6663,11 +6663,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -6701,6 +6696,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -6747,11 +6747,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -6785,6 +6780,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -6830,11 +6830,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -6868,6 +6863,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -6913,11 +6913,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -6951,6 +6946,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -6997,11 +6997,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -7035,6 +7030,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -7081,11 +7081,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -7119,6 +7114,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -7165,11 +7165,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -7203,6 +7198,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -7250,11 +7250,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -7288,6 +7283,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -7334,11 +7334,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -7372,6 +7367,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -7419,11 +7419,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -7457,6 +7452,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -7503,11 +7503,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -7541,6 +7536,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -7586,11 +7586,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -7624,6 +7619,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -7670,11 +7670,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -7708,6 +7703,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -7754,11 +7754,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -7792,6 +7787,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -7839,11 +7839,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -7877,6 +7872,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -7923,11 +7923,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -7961,6 +7956,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -8007,11 +8007,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -8045,6 +8040,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -8092,11 +8092,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -8130,6 +8125,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -8176,11 +8176,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -8214,6 +8209,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -8259,11 +8259,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -8297,6 +8292,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -8344,11 +8344,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -8382,6 +8377,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -8428,11 +8428,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -8466,6 +8461,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -8513,11 +8513,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -8551,6 +8546,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -8597,11 +8597,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -8635,6 +8630,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -8681,11 +8681,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -8719,6 +8714,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -8765,11 +8765,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -8803,6 +8798,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -8849,11 +8849,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -8887,6 +8882,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -8931,11 +8931,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -8969,6 +8964,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -9015,11 +9015,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -9053,6 +9048,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -9099,11 +9099,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -9137,6 +9132,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -9184,11 +9184,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -9222,6 +9217,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -9268,11 +9268,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -9306,6 +9301,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -9352,11 +9352,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -9390,6 +9385,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -9436,11 +9436,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -9474,6 +9469,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -9520,11 +9520,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -9558,6 +9553,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -9605,11 +9605,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -9643,6 +9638,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -9689,11 +9689,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -9727,6 +9722,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -9772,11 +9772,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "10:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -9810,6 +9805,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "10:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -9857,11 +9857,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -9895,6 +9890,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -9939,11 +9939,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -9977,6 +9972,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -10024,11 +10024,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -10062,6 +10057,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -10108,11 +10108,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -10146,6 +10141,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -10193,11 +10193,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -10231,6 +10226,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -10274,11 +10274,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "10:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -10312,6 +10307,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "10:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -10358,11 +10358,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -10396,6 +10391,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 11:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -10442,11 +10442,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -10480,6 +10475,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -10525,11 +10525,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -10563,6 +10558,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -10609,11 +10609,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -10647,6 +10642,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -10692,11 +10692,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -10730,6 +10725,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -10776,11 +10776,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00AM - 10:00PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -10814,6 +10809,11 @@
           "Day": "Friday",
           "Hours": "9:00AM - 9:00PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00AM - 10:00PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -10861,11 +10861,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -10899,6 +10894,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -10945,11 +10945,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -10983,6 +10978,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -11029,11 +11029,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -11067,6 +11062,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -11113,11 +11113,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -11151,6 +11146,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -11197,11 +11197,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -11235,6 +11230,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -11282,11 +11282,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -11320,6 +11315,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -11366,11 +11366,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -11404,6 +11399,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -11450,11 +11450,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -11488,6 +11483,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -11531,11 +11531,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -11569,6 +11564,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -11615,11 +11615,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -11653,6 +11648,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -11699,11 +11699,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -11737,6 +11732,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -11783,11 +11783,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -11821,6 +11816,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -11867,11 +11867,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 8:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -11905,6 +11900,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 8:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -11951,11 +11951,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -11989,6 +11984,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -12036,11 +12036,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -12074,6 +12069,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -12121,11 +12121,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -12159,6 +12154,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -12205,11 +12205,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -12243,6 +12238,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -12290,11 +12290,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -12328,6 +12323,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -12374,11 +12374,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -12412,6 +12407,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -12458,11 +12458,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -12496,6 +12491,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -12542,11 +12542,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -12580,6 +12575,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -12626,11 +12626,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -12664,6 +12659,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 7:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -12710,11 +12710,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -12748,6 +12743,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 8:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -12795,11 +12795,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -12833,6 +12828,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -12880,11 +12880,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "10:00 AM - 3:00 PM",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -12918,6 +12913,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -12965,11 +12965,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "10:00 AM - 3:00 PM",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -13003,6 +12998,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -13050,11 +13050,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -13088,6 +13083,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -13136,11 +13136,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -13174,6 +13169,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -13221,11 +13221,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -13259,6 +13254,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -13305,11 +13305,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -13343,6 +13338,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -13389,11 +13389,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -13427,6 +13422,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -13474,11 +13474,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -13512,6 +13507,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -13558,11 +13558,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -13596,6 +13591,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -13641,11 +13641,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -13679,6 +13674,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -13727,11 +13727,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -13765,6 +13760,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -13813,11 +13813,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -13851,6 +13846,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -13898,11 +13898,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -13936,6 +13931,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -13983,11 +13983,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -14021,6 +14016,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -14067,11 +14067,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -14105,6 +14100,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 8:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -14153,11 +14153,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -14191,6 +14186,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -14237,11 +14237,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -14275,6 +14270,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -14322,11 +14322,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -14360,6 +14355,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -14406,11 +14406,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -14444,6 +14439,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -14490,11 +14490,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -14528,6 +14523,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -14574,11 +14574,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -14612,6 +14607,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -14657,11 +14657,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -14695,6 +14690,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -14743,11 +14743,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -14781,6 +14776,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -14823,11 +14823,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -14861,6 +14856,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 8:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -14908,11 +14908,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -14946,6 +14941,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -14993,11 +14993,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -15031,6 +15026,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -15078,11 +15078,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -15116,6 +15111,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -15162,11 +15162,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -15200,6 +15195,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -15247,11 +15247,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -15285,6 +15280,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -15331,11 +15331,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -15369,6 +15364,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -15416,11 +15416,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -15454,6 +15449,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -15501,11 +15501,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -15539,6 +15534,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -15585,11 +15585,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -15623,6 +15618,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -15670,11 +15670,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -15708,6 +15703,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -15754,11 +15754,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -15792,6 +15787,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -15839,11 +15839,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -15877,6 +15872,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -15924,11 +15924,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -15962,6 +15957,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -16008,11 +16008,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -16046,6 +16041,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -16092,11 +16092,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -16130,6 +16125,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -16177,11 +16177,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -16215,6 +16210,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -16261,11 +16261,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -16299,6 +16294,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -16345,11 +16345,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "10:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -16383,6 +16378,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "10:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -16428,11 +16428,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -16466,6 +16461,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -16514,11 +16514,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -16552,6 +16547,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -16595,11 +16595,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -16633,6 +16628,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -16679,11 +16679,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -16717,6 +16712,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -16764,11 +16764,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -16802,6 +16797,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -16847,11 +16847,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -16885,6 +16880,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -16931,11 +16931,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -16969,6 +16964,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -17017,11 +17017,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -17055,6 +17050,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -17103,11 +17103,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -17141,6 +17136,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -17188,11 +17188,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -17226,6 +17221,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 8:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -17272,11 +17272,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -17310,6 +17305,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -17356,11 +17356,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -17394,6 +17389,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -17440,11 +17440,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -17478,6 +17473,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -17526,11 +17526,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -17564,6 +17559,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -17610,11 +17610,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -17648,6 +17643,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -17695,11 +17695,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -17733,6 +17728,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -17779,11 +17779,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -17817,6 +17812,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -17863,11 +17863,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -17901,6 +17896,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -17947,11 +17947,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -17985,6 +17980,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -18029,11 +18029,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -18067,6 +18062,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -18111,11 +18111,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -18149,6 +18144,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -18194,11 +18194,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -18232,6 +18227,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 8:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -18279,11 +18279,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -18317,6 +18312,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -18363,11 +18363,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -18401,6 +18396,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -18446,11 +18446,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -18484,6 +18479,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -18530,11 +18530,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -18568,6 +18563,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -18609,11 +18609,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -18647,6 +18642,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 8:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -18692,11 +18692,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -18730,6 +18725,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -18773,11 +18773,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -18811,6 +18806,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -18857,11 +18857,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -18895,6 +18890,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -18942,11 +18942,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -18980,6 +18975,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -19024,11 +19024,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -19062,6 +19057,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -19105,11 +19105,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -19143,6 +19138,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "8:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -19190,11 +19190,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -19228,6 +19223,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -19273,11 +19273,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -19311,6 +19306,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -19358,11 +19358,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -19396,6 +19391,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -19440,11 +19440,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -19478,6 +19473,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -19524,11 +19524,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -19562,6 +19557,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -19607,11 +19607,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -19645,6 +19640,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -19692,11 +19692,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -19730,6 +19725,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -19775,11 +19775,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -19813,6 +19808,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -19858,11 +19858,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -19896,6 +19891,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -19941,11 +19941,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -19979,6 +19974,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -20026,11 +20026,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -20064,6 +20059,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -20110,11 +20110,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -20148,6 +20143,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -20194,11 +20194,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -20232,6 +20227,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -20277,11 +20277,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -20315,6 +20310,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -20360,11 +20360,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -20398,6 +20393,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -20446,11 +20446,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -20484,6 +20479,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -20528,11 +20528,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -20566,6 +20561,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -20612,11 +20612,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -20650,6 +20645,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -20696,11 +20696,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -20734,6 +20729,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -20779,11 +20779,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -20817,6 +20812,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -20864,11 +20864,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -20902,6 +20897,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -20948,11 +20948,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -20986,6 +20981,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -21032,11 +21032,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -21070,6 +21065,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -21114,11 +21114,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -21152,6 +21147,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -21197,11 +21197,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -21235,6 +21230,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -21281,11 +21281,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -21319,6 +21314,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -21365,11 +21365,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -21403,6 +21398,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -21449,11 +21449,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -21487,6 +21482,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -21533,11 +21533,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -21571,6 +21566,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 6:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 8:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -21617,11 +21617,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -21655,6 +21650,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -21701,11 +21701,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -21739,6 +21734,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -21782,11 +21782,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -21820,6 +21815,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -21866,11 +21866,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -21904,6 +21899,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -21949,11 +21949,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -21987,6 +21982,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -22034,11 +22034,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -22072,6 +22067,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -22118,11 +22118,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -22156,6 +22151,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -22200,11 +22200,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -22238,6 +22233,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -22284,11 +22284,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -22322,6 +22317,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -22367,11 +22367,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -22405,6 +22400,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -22450,11 +22450,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -22488,6 +22483,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -22534,11 +22534,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -22572,6 +22567,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -22620,11 +22620,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -22658,6 +22653,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -22704,11 +22704,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -22742,6 +22737,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -22789,11 +22789,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -22827,6 +22822,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -22873,11 +22873,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "10:00 AM - 3:00 PM",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -22911,6 +22906,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -22958,11 +22958,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -22996,6 +22991,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -23042,11 +23042,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -23080,6 +23075,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -23126,11 +23126,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -23164,6 +23159,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -23205,11 +23205,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -23243,6 +23238,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -23289,11 +23289,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -23327,6 +23322,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -23373,11 +23373,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -23411,6 +23406,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -23456,11 +23456,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -23494,6 +23489,11 @@
           "Day": "Friday",
           "Hours": "9:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -23539,11 +23539,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "10:00 AM - 10:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -23577,6 +23572,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "10:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -23624,11 +23624,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -23662,6 +23657,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -23708,11 +23708,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -23746,6 +23741,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -23793,11 +23793,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -23831,6 +23826,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -23872,11 +23872,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "10:00 AM - 6:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -23910,6 +23905,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 6:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "10:00 AM - 8:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -23958,11 +23958,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -23996,6 +23991,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -24042,11 +24042,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -24080,6 +24075,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 10:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -24127,11 +24127,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -24165,6 +24160,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -24212,11 +24212,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -24250,6 +24245,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -24295,11 +24295,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -24333,6 +24328,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -24380,11 +24380,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -24418,6 +24413,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -24465,11 +24465,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -24503,6 +24498,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
@@ -24547,11 +24547,6 @@
       "Phone": "1300723388",
       "OpeningHours": [
         {
-          "Day": "Friday",
-          "Hours": "Closed",
-          "Date": "2026-12-25T00:00:00.0000000"
-        },
-        {
           "Day": "Saturday",
           "Hours": "9:00 AM - 9:00 PM",
           "Date": "2026-12-26T00:00:00.0000000"
@@ -24585,6 +24580,11 @@
           "Day": "Friday",
           "Hours": "10:00 AM - 7:00 PM",
           "Date": "2027-01-01T00:00:00.0000000"
+        },
+        {
+          "Day": "Saturday",
+          "Hours": "9:00 AM - 9:00 PM",
+          "Date": "2027-01-02T00:00:00.0000000"
         }
       ],
       "IsOpenToday": false
